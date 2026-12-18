@@ -1,0 +1,17 @@
+{
+  "name": "prj-contractor-freelancer-management",
+  "displayName": "Scoping Milestones, IP Assignment, and QA for External Contractors (Quản trị phạm vi cột mốc, quyền IP và QA cho nhà thầu ngoài)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-contractor-freelancer-management",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Scoping Milestones, IP Assignment, and QA for External Contractors | Quản trị phạm vi cột mốc, quyền IP và QA cho nhà thầu ngoài - Cấu trúc các cột mốc hợp đồng SOW",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-contractor-freelancer-management (Quản trị phạm vi cột mốc, quyền IP và QA cho nhà thầu ngoài) to my current task",
+    "Validate inputs and checklist for prj-contractor-freelancer-management"
+  ]
+}
